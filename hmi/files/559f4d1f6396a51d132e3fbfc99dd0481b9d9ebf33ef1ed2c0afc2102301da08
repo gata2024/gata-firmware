@@ -1,0 +1,50 @@
+{
+ "engineVersion": "2.35.0",
+ "copied": "2026-12-05T20:18:48.090Z",
+ "files": {
+  "config.js": {
+   "size": 3439,
+   "sha256": "1a6dfcd82bdfc09e32489247119fca90e5d19fdb7a7fa8cb48d5be5bdc857103"
+  },
+  "i18n.js": {
+   "size": 76773,
+   "sha256": "2c0e074d86caafe4d262ebef913ad051ff62ed90452a1f3380b19f692f3832f0"
+  },
+  "util.js": {
+   "size": 4239,
+   "sha256": "e7db1f161f7ada9d5eb025feea1fa304e41bfb59161faf262d8ea5666bc7ff87"
+  },
+  "license.js": {
+   "size": 7644,
+   "sha256": "15791736c9375f9c6f791c6bfed26a0a01cebd3151d9c95571e2792f147437dd"
+  },
+  "validate.js": {
+   "size": 6084,
+   "sha256": "fe7a15ed4402907470c2e8b3f90c958986784eaaa7910afd0b0a7af237fdbaba"
+  },
+  "dfuse.js": {
+   "size": 13645,
+   "sha256": "33526043535c4cb14603cb8b8016d9700c82eecf4ce9a7a535489e7d775d3417"
+  },
+  "transport.js": {
+   "size": 10064,
+   "sha256": "5a3a54e2d439045a5cb78705feccfe33c662891ce3dcdd873da9db24491501bf"
+  },
+  "gata.js": {
+   "size": 21489,
+   "sha256": "03578cdc9cca11fd7c4ca5325d337aea32b950f45af68e8d9affa59cb472d77f"
+  },
+  "esp.js": {
+   "size": 3405,
+   "sha256": "474d2be6b2490a3d0a5c6a000cd8c234c534f5bb41a74269dc315a4d15063e9f"
+  },
+  "cloud.js": {
+   "size": 26567,
+   "sha256": "3362ed67af0368a2771d2c9163d4fe6ae4ecbd3831876b256d8ff62bb597c809"
+  },
+  "flows.js": {
+   "size": 53346,
+   "sha256": "988f211e01ee4c41f8b534e9b4f3f9d8672bdcb1c4c3e3b1474dd76c33300cfc"
+  }
+ }
+}
