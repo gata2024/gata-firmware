@@ -5,10 +5,86 @@
     "updated":  "2026-12-13",
     "versions":  [
                      {
+                         "version":  "13_12_26_test_rev8_8",
+                         "release":  71,
+                         "date":  "2026-12-13",
+                         "latest":  true,
+                         "board":  "rev8",
+                         "notes":  "",
+                         "controller":  {
+                                            "url":  "../../controller_13_12_26_test_rev8_8.bin",
+                                            "size":  1479776,
+                                            "sha256":  "f348101c4a9c26537f3ddd787ae49f47b003fc88c51619cbc1d9f8c370dc58b9",
+                                            "source":  "NPC20_mini.bin",
+                                            "built":  "2026-12-13 14:52",
+                                            "build":  "Dec 13 2026 14:52:14",
+                                            "dataFormat":  1,
+                                            "name":  "Controller 71"
+                                        },
+                         "system":  {
+                                        "url":  "../../system_13_12_26_test_rev8_8.bin",
+                                        "size":  127620,
+                                        "sha256":  "8edee44c6190e149b3925a5702ce316f1d273f67b005e25a33b0bff678db319d",
+                                        "source":  "system_08_11_26_test_rev8_3.bin",
+                                        "built":  "2026-11-07 05:53"
+                                    },
+                         "esp":  {
+                                     "bootloader":  {
+                                                        "url":  "../../esp/13_12_26_test_rev8_6/bootloader.bin",
+                                                        "size":  17536,
+                                                        "sha256":  "095bbcc7357184f68144ab40b152e2f6d68fc9d07f642c17c7888c533ddc67d3",
+                                                        "source":  "bootloader.bin",
+                                                        "built":  "2026-11-08 18:09"
+                                                    },
+                                     "partitions":  {
+                                                        "url":  "../../esp/13_12_26_test_rev8_6/partitions.bin",
+                                                        "size":  3072,
+                                                        "sha256":  "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+                                                        "source":  "partitions.bin",
+                                                        "built":  "2026-11-08 18:09"
+                                                    },
+                                     "boot_app0":  {
+                                                       "url":  "../../esp/13_12_26_test_rev8_6/boot_app0.bin",
+                                                       "size":  8192,
+                                                       "sha256":  "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                                                       "source":  "boot_app0.bin",
+                                                       "built":  "2023-07-24 11:13"
+                                                   },
+                                     "firmware":  {
+                                                      "url":  "../../esp/13_12_26_test_rev8_6/firmware.bin",
+                                                      "size":  1315200,
+                                                      "sha256":  "0b272cdd8d97d15e9a52aefc6fd165efd33d4d2564bc5db59cb62f6bd2a77344",
+                                                      "source":  "firmware.bin",
+                                                      "built":  "2026-12-13 14:36"
+                                                  },
+                                     "build":  "Dec 13 2026 14:36:43",
+                                     "name":  "Cloud module 69"
+                                 },
+                         "license":  {
+                                         "url":  "../../licenses/13_12_26_test_rev8_8.lic",
+                                         "size":  331,
+                                         "sha256":  "ce34f3084631419b48aa544b6f19f61a6e7d2e518f6c6ea395ed39b4f6823477",
+                                         "source":  "13_12_26_test_rev8_8.lic",
+                                         "built":  "2026-12-13 14:52"
+                                     },
+                         "hmi":  {
+                                     "version":  "26.12.13.1428",
+                                     "format":  "files",
+                                     "url":  "../../hmi/hmi_26.12.13.1428.json",
+                                     "size":  17201,
+                                     "sha256":  "e20a0dcfde0c7c3b5397e8462e4877bb2b5196c7b1e0fb97f1c6089168a7bc3e",
+                                     "files":  "../../hmi/files/",
+                                     "count":  149,
+                                     "total":  60630856,
+                                     "built":  "2026-12-13 14:29",
+                                     "name":  "Screen 69.1"
+                                 }
+                     },
+                     {
                          "version":  "13_12_26_test_rev8_7",
                          "release":  70,
                          "date":  "2026-12-13",
-                         "latest":  true,
+                         "latest":  false,
                          "board":  "rev8",
                          "notes":  "",
                          "controller":  {
