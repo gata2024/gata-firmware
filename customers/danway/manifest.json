@@ -2,12 +2,88 @@
     "product":  "GATA Controller",
     "channel":  "danway",
     "customer":  "Danway",
-    "updated":  "2026-10-29",
+    "updated":  "2026-12-31",
     "versions":  [
+                     {
+                         "version":  "31_12_26_Danway_rev8",
+                         "release":  1,
+                         "date":  "2026-12-31",
+                         "latest":  true,
+                         "board":  "rev8",
+                         "notes":  "",
+                         "controller":  {
+                                            "url":  "../../controller_31_12_26_Danway_rev8.bin",
+                                            "size":  1565836,
+                                            "sha256":  "1954100cd51bf4417b15e13b58ced89a92b691d6c70e8ecf0b1d24661aef489a",
+                                            "source":  "NPC20_mini.bin",
+                                            "built":  "2026-12-30 08:58",
+                                            "build":  "Dec 30 2026 08:58:21",
+                                            "dataFormat":  1,
+                                            "name":  "Controller 1"
+                                        },
+                         "system":  {
+                                        "url":  "../../system_31_12_26_Danway_rev8.bin",
+                                        "size":  127620,
+                                        "sha256":  "8edee44c6190e149b3925a5702ce316f1d273f67b005e25a33b0bff678db319d",
+                                        "source":  "system_14_12_26_test_rev8.bin",
+                                        "built":  "2026-11-07 05:53"
+                                    },
+                         "esp":  {
+                                     "bootloader":  {
+                                                        "url":  "../../esp/31_12_26_Danway_rev8/bootloader.bin",
+                                                        "size":  17536,
+                                                        "sha256":  "095bbcc7357184f68144ab40b152e2f6d68fc9d07f642c17c7888c533ddc67d3",
+                                                        "source":  "bootloader.bin",
+                                                        "built":  "2026-12-26 07:50"
+                                                    },
+                                     "partitions":  {
+                                                        "url":  "../../esp/31_12_26_Danway_rev8/partitions.bin",
+                                                        "size":  3072,
+                                                        "sha256":  "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+                                                        "source":  "partitions.bin",
+                                                        "built":  "2026-12-26 07:50"
+                                                    },
+                                     "boot_app0":  {
+                                                       "url":  "../../esp/31_12_26_Danway_rev8/boot_app0.bin",
+                                                       "size":  8192,
+                                                       "sha256":  "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                                                       "source":  "boot_app0.bin",
+                                                       "built":  "2023-07-24 11:13"
+                                                   },
+                                     "firmware":  {
+                                                      "url":  "../../esp/31_12_26_Danway_rev8/firmware.bin",
+                                                      "size":  1322960,
+                                                      "sha256":  "9b41e438791add90631c939bf82d8954e0ec8b026adeefc7034576b5642fe7ab",
+                                                      "source":  "firmware.bin",
+                                                      "built":  "2026-12-30 09:32"
+                                                  },
+                                     "build":  "Dec 30 2026 09:31:50",
+                                     "name":  "Cloud module 1"
+                                 },
+                         "license":  {
+                                         "url":  "../../licenses/31_12_26_Danway_rev8.lic",
+                                         "size":  333,
+                                         "sha256":  "a502cfbc5177a916de017a5e3d37904d805ed79b2c8c5122f62f3a747367935e",
+                                         "source":  "31_12_26_Danway_rev8.lic",
+                                         "built":  "2026-12-31 07:07"
+                                     },
+                         "hmi":  {
+                                     "version":  "26.12.31.0654",
+                                     "format":  "files",
+                                     "url":  "../../hmi/hmi_26.12.31.0654.json",
+                                     "size":  16868,
+                                     "sha256":  "e5e21d3401c734f82d110a14846c0579683c035de3dbc6cfe75716e44e8cdfa2",
+                                     "files":  "../../hmi/files/",
+                                     "count":  146,
+                                     "total":  60848616,
+                                     "built":  "2026-12-31 06:55",
+                                     "name":  "Screen 1.1"
+                                 }
+                     },
                      {
                          "version":  "16_10_26_Danway_rev5old",
                          "date":  "2026-10-16",
-                         "latest":  true,
+                         "latest":  false,
                          "board":  "rev5old",
                          "notes":  "",
                          "controller":  {
@@ -30,7 +106,8 @@
                                          "sha256":  "a3fc2223c8223ed633cbac3dd93b60cfbe2043a96bc1d6289c81e03b6d131246",
                                          "source":  "16_10_26_Danway_rev5old.lic",
                                          "built":  "2026-10-16 15:28"
-                                     }
+                                     },
+                         "release":  1
                      },
                      {
                          "version":  "16_10_26_Danway_rev5",
@@ -58,7 +135,8 @@
                                          "sha256":  "9dc6ac38f3ed591645bd91b9fa8c039625327eb7a4be15bdcaed16ae580a7758",
                                          "source":  "16_10_26_Danway_rev5.lic",
                                          "built":  "2026-10-16 15:26"
-                                     }
+                                     },
+                         "release":  1
                      }
                  ]
 }
