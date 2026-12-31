@@ -5,10 +5,87 @@
     "updated":  "2026-12-31",
     "versions":  [
                      {
+                         "version":  "31_12_26_Danway_rev8_2",
+                         "release":  2,
+                         "date":  "2026-12-31",
+                         "latest":  true,
+                         "board":  "rev8",
+                         "notes":  "",
+                         "controller":  {
+                                            "url":  "../../controller_31_12_26_Danway_rev8_2.bin",
+                                            "size":  1574224,
+                                            "sha256":  "4d704a52ab61ddfe77c088d6a9efce7fcfa67c114ed3608a8fb36c14038734ef",
+                                            "source":  "NPC20_mini.bin",
+                                            "built":  "2026-12-31 11:14",
+                                            "build":  "Dec 31 2026 11:13:58",
+                                            "dataFormat":  1,
+                                            "name":  "Controller 2"
+                                        },
+                         "system":  {
+                                        "url":  "../../system_31_12_26_Danway_rev8_2.bin",
+                                        "size":  127620,
+                                        "sha256":  "8edee44c6190e149b3925a5702ce316f1d273f67b005e25a33b0bff678db319d",
+                                        "source":  "system_14_12_26_test_rev8_2.bin",
+                                        "built":  "2026-11-07 05:53"
+                                    },
+                         "esp":  {
+                                     "bootloader":  {
+                                                        "url":  "../../esp/31_12_26_Danway_rev8_2/bootloader.bin",
+                                                        "size":  17536,
+                                                        "sha256":  "095bbcc7357184f68144ab40b152e2f6d68fc9d07f642c17c7888c533ddc67d3",
+                                                        "source":  "bootloader.bin",
+                                                        "built":  "2026-12-31 10:24"
+                                                    },
+                                     "partitions":  {
+                                                        "url":  "../../esp/31_12_26_Danway_rev8_2/partitions.bin",
+                                                        "size":  3072,
+                                                        "sha256":  "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd",
+                                                        "source":  "partitions.bin",
+                                                        "built":  "2026-12-31 10:24"
+                                                    },
+                                     "boot_app0":  {
+                                                       "url":  "../../esp/31_12_26_Danway_rev8_2/boot_app0.bin",
+                                                       "size":  8192,
+                                                       "sha256":  "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+                                                       "source":  "boot_app0.bin",
+                                                       "built":  "2023-07-24 11:13"
+                                                   },
+                                     "firmware":  {
+                                                      "url":  "../../esp/31_12_26_Danway_rev8_2/firmware.bin",
+                                                      "size":  1324944,
+                                                      "sha256":  "d65ea39757cbfcb2e229f232b78a058b76198c7e6983a070fb53f6ccfc5c7821",
+                                                      "source":  "firmware.bin",
+                                                      "built":  "2026-12-31 11:10"
+                                                  },
+                                     "build":  "Dec 31 2026 11:10:33",
+                                     "name":  "Cloud module 2"
+                                 },
+                         "requireEsp":  true,
+                         "license":  {
+                                         "url":  "../../licenses/31_12_26_Danway_rev8_2.lic",
+                                         "size":  336,
+                                         "sha256":  "d84a49ad1e49c33a960f7ec088342dfcca23183d0a0b7e367a8e4164023f0776",
+                                         "source":  "31_12_26_Danway_rev8_2.lic",
+                                         "built":  "2026-12-31 11:47"
+                                     },
+                         "hmi":  {
+                                     "version":  "26.12.31.1114",
+                                     "format":  "files",
+                                     "url":  "../../hmi/hmi_26.12.31.1114.json",
+                                     "size":  16868,
+                                     "sha256":  "e7f99dbf7419791b87378b386657885a283c4fe025661804e9fed8925c26a249",
+                                     "files":  "../../hmi/files/",
+                                     "count":  146,
+                                     "total":  60849256,
+                                     "built":  "2026-12-31 11:15",
+                                     "name":  "Screen 2.1"
+                                 }
+                     },
+                     {
                          "version":  "31_12_26_Danway_rev8",
                          "release":  1,
                          "date":  "2026-12-31",
-                         "latest":  true,
+                         "latest":  false,
                          "board":  "rev8",
                          "notes":  "",
                          "controller":  {
